@@ -18,6 +18,6 @@
 
 ### 更新式
 ```math
-x_{k+1} = x_{k} - \frac{f(x_k)}{f'(x_k)}
+\boldsymbol{x}_{k+1} = \boldsymbol{x}_{k} - \frac{f(\boldsymbol{x}_k)}{f'(\boldsymbol{x}_k)}
 ```
 
