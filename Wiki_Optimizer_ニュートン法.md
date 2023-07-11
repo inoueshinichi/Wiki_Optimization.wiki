@@ -1,0 +1,17 @@
+# ニュートン法
+
+## 参考
++ 
+
+## 用途
++ 与えられた方程式の解を数値的に求める手法.
++ 導関数が0になる解を求めるような最適化にはニュートン法を利用できる.
+
+## 特徴
++ 関数 $y=f(\boldsymbol{x})$ を設定する.
++ 初期値 $\boldsymbol{x_{0}}$ から逐次 $\boldsymbol{x_{1}},\boldsymbol{x_{2}},\cdots$ と最適解 $\hat{\boldsymbol{x}}$ に近づけていく.
+
+### 適用方法
+1. 初期値 $\boldsymbol{x}_{0}$ と ある十分小さいスカラ値 $\epsilon$ を与える.
+2. $\boldsymbol{x}_{k}$ における関数 $f(\boldsymbol{x}_{k})$ の接線(接平面)と $\boldsymbol{x}$ の各軸(次元)との交点(パラメータ) $\boldsymbol{x}_{k+1}$ を求める.
+
