@@ -16,3 +16,8 @@
 2. $\boldsymbol{x}_k$ における関数 $f(\boldsymbol{x}_{k})$ の接線(接平面)と $\boldsymbol{x}$ の各軸(次元)との交点(パラメータ) $\boldsymbol{x}_{k+1}$ を求める.
 3. 右式の条件を満たした場合, 反復処理を終了 $||\boldsymbol{x}_{k+1} - \boldsymbol{x}_k|| \leqq \epsilon$
 
+### 更新式
+```math
+x_{k+1} = x_{k} - \frac{f(x_k)}{f'(x_k)}
+```
+
